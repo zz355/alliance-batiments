@@ -1,4 +1,4 @@
-# Alliance Bâtiments — site officiel
+# ILM BAT — site officiel
 
 Site vitrine statique, sans dépendance de build : ouvrez [index.html](./index.html) directement dans un navigateur ou déployez le dossier sur un hébergement statique.
 
@@ -18,4 +18,4 @@ Le formulaire prépare un e-mail via le logiciel de messagerie de l’utilisateu
 
 ## Mise en ligne
 
-Le site est prêt pour un déploiement sur un hébergement statique et un futur nom de domaine. Idées à vérifier auprès d’un registrar avant toute recommandation définitive : `alliancebatiments.fr` et `alliance-batiments.fr`. Aucun achat de domaine n’est effectué par ce projet.
+Le site est prêt pour un déploiement sur un hébergement statique et un futur nom de domaine. Idées à vérifier auprès d’un registrar avant toute recommandation définitive : `ilmbat.fr` et `ilm-bat.fr`. Aucun achat de domaine n’est effectué par ce projet.

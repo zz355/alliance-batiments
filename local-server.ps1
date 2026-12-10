@@ -4,7 +4,7 @@ $root = (Resolve-Path (Split-Path -Parent $MyInvocation.MyCommand.Path)).Path
 $listener = [System.Net.HttpListener]::new()
 $listener.Prefixes.Add("http://localhost:$Port/")
 $listener.Start()
-Write-Host "Alliance Bâtiments disponible sur http://localhost:$Port"
+Write-Host "ILM BAT disponible sur http://localhost:$Port"
 
 $mimeTypes = @{
   '.html' = 'text/html; charset=utf-8'
@@ -34,6 +34,7 @@ try {
     }
 
     $extension = [IO.Path]::GetExtension($candidate).ToLowerInvariant()
+    $context.Response.Headers['Cache-Control'] = 'no-store, no-cache, must-revalidate'
     $context.Response.ContentType = if ($mimeTypes.ContainsKey($extension)) { $mimeTypes[$extension] } else { 'application/octet-stream' }
     $bytes = [IO.File]::ReadAllBytes($candidate)
     $context.Response.ContentLength64 = $bytes.Length
